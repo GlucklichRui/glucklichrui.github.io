@@ -14,7 +14,7 @@ I am a PhD student at the math department of [Johns Hopkins University](https://
 I did my undergraduate study at the math department of [Tsinghua University](https://math.tsinghua.edu.cn/), my undergraduate advisor is [Bin Xu](https://sites.google.com/view/binxumath/home).
 
 
-I am interested about the [relative Langlands duality](https://math.jhu.edu/~sakellar/BZSVpaperV2.pdf), which provides a categorical framework for the study of automorphic periods over a global function field. 
+I am interested about in building theory for [relative Langlands duality](https://math.jhu.edu/~sakellar/BZSVpaperV2.pdf) and the computational aspect of representation theory. 
 
 
 I benefit a lot from the online [automorphic project seminar](https://researchseminars.org/seminar/AutomorphicProject) and [atlas seminar](https://researchseminars.org/seminar/atlas).

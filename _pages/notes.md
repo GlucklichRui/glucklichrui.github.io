@@ -52,6 +52,9 @@ AI assisted examples:
 [LLC for covering groups](https://glucklichrui.github.io/files/LLC_covering.pdf), [Dual groups for covering groups](https://glucklichrui.github.io/files/Dual_groups.pdf)
 
 
+[Endoscopic dual groups](https://glucklichrui.github.io/files/Endoscopy.pdf)
+
+
 Classics: 
 
 

@@ -11,4 +11,4 @@ author_profile: true
 
 [The symplectic period on U(5)](https://glucklichrui.github.io/files/U5-period-converse.pdf)
 
-[Conjecture on unitary periods](https://glucklichrui.github.io/files/Conjecture-on-unitary-periods.pdf)
+[A Conjecture Concerning Unitary Periods](https://glucklichrui.github.io/files/Conjecture-on-unitary-periods.pdf)

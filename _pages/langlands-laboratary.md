@@ -14,3 +14,5 @@ author_profile: true
 [A Conjecture Concerning Unitary Periods](https://glucklichrui.github.io/files/Conjecture-on-unitary-periods.pdf)
 
 [A Kuznetsov Proof of Global Quadratic Base Change for GL₂](https://glucklichrui.github.io/files/Quadratic-base-change-proof.pdf)
+
+[Spherical varieties for quasisplit groups](https://glucklichrui.github.io/files/Quasisplit_Spherical_Varieties_SV.pdf)

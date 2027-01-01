@@ -7,6 +7,8 @@ author_profile: true
 
 {% include base_path %}
 
+## Research Drafts
+
 [Global Poisson Summation for Stable Base Change from U(2)](https://glucklichrui.github.io/files/U2-global-Poisson-English.pdf)
 
 [The symplectic period on U(5)](https://glucklichrui.github.io/files/U5-period-converse.pdf)
@@ -15,4 +17,4 @@ author_profile: true
 
 [A Kuznetsov Proof of Global Quadratic Base Change for GL₂](https://glucklichrui.github.io/files/Quadratic-base-change-proof.pdf)
 
-[Spherical varieties for quasisplit groups](https://glucklichrui.github.io/files/Quasisplit_Spherical_Varieties_SV.pdf)
+## [Spherical varieties for quasisplit groups](https://glucklichrui.github.io/files/Quasisplit_Spherical_Varieties_SV.pdf)

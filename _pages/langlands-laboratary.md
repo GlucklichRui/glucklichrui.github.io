@@ -17,4 +17,4 @@ author_profile: true
 
 [A Kuznetsov Proof of Global Quadratic Base Change for GL₂](https://glucklichrui.github.io/files/Quadratic-base-change-proof.pdf)
 
-## [Spherical varieties for quasisplit groups](https://glucklichrui.github.io/files/Quasisplit_Spherical_Varieties_SV.pdf)
+
